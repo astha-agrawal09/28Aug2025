@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/astha-agrawal09/28Aug2025-Frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/astha-agrawal09/28Aug2025-Backend.git
